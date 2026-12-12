@@ -42,7 +42,6 @@ My nickname is awesomeTeacherBot.
 I love my nickname but I wish people would call me awesomeTeacherBot.
 My favorite subject is Computer Science.
 
-
 Cinema: Kino 10X
 Movie: Space Crystal
 Hall: 3
@@ -67,3 +66,7 @@ Price: 25 GEL
 VIP: true
 ====================
 Group total: 55 GEL
+
+Final price: 20 GEL
+Discount: 5 GEL
+8
